@@ -1,4 +1,6 @@
-Flask
+streamlit
+numpy
 tensorflow
-scikit-learn
-gunicorn
+joblib
+pandas
+plotly
